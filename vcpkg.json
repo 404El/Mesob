@@ -1,0 +1,11 @@
+{
+  "name": "mesob",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "sqlite3",
+    "nlohmann-json",
+    "curl",
+    "gtest"
+  ],
+  "builtin-baseline": "f7055c497937837165a81d44ab5fd498ceeed31a"
+}
