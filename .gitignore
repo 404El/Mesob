@@ -1,7 +1,8 @@
 # Build output
 build/
+build-ci/
 out/
-cmake-build-*/
+cmake-build-*
 
 # vcpkg
 vcpkg_installed/
