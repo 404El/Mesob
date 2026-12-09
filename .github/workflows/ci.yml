@@ -30,6 +30,14 @@ jobs:
       - name: Set up MSVC (Windows)
         if: runner.os == 'Windows'
         uses: ilammy/msvc-dev-cmd@v1
+      
+      
+      # msvc-dev-cmd points VCPKG_ROOT at Visual Studio's built-in vcpkg.
+      # Point it back at our own copy so the pinned baseline is used.
+      - name: Use our own vcpkg (Windows)
+        if: runner.os == 'Windows'
+        shell: bash
+        run: echo "VCPKG_ROOT=${{ github.workspace }}/vcpkg" >> "$GITHUB_ENV"
 
       - name: Get vcpkg
         shell: bash
