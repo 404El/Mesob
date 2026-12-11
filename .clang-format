@@ -1,0 +1,10 @@
+BasedOnStyle: Google
+IndentWidth: 4
+ColumnLimit: 100
+AccessModifierOffset: -4
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortFunctionsOnASingleLine: Empty
+AlignConsecutiveShortCaseStatements:
+  Enabled: true
+DerivePointerAlignment: false
+PointerAlignment: Left

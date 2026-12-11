@@ -69,3 +69,21 @@ jobs:
 
       - name: Test
         run: ctest --preset ci
+
+  format:
+    name: Check formatting
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install clang-format
+        run: pip install clang-format==23.1.5
+
+      - name: Check formatting
+        run: git ls-files '*.cpp' '*.hpp' | xargs -r clang-format --dry-run --Werror
